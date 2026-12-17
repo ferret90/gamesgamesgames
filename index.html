@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Chromatic — discover and play browser games.">
+  <title>Chromatic — Play something different</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Chromatic home"><span class="brand-mark">C</span><span>chromatic<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#discover">Discover</a><a href="#categories">Categories</a><a href="#recent">Recently added</a>
+    </nav>
+    <div class="header-actions"><button class="button button-quiet" id="loginButton">Log in</button><button class="button button-primary" id="signupButton">Create account <span>↗</span></button></div>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+  </header>
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT FAVORITE GAME IS HERE</div>
+        <h1>A little break.<br><span>A lot of fun.</span></h1>
+        <p>Discover a hand-picked collection of games you can jump into right from your browser.</p>
+        <a class="button button-primary hero-cta" href="#library">Explore games <span>↓</span></a>
+        <div class="hero-note"><span class="avatars"><i>✦</i><i>◈</i><i>●</i></span><span>A growing collection, ready when you are.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative game artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-card art-card-back"><span>✳</span></div>
+        <div class="art-card art-card-front"><div class="pixel-sun">✦</div><div class="pixel-hill hill-a"></div><div class="pixel-hill hill-b"></div><div class="art-caption">PRESS START <b>▶</b></div></div>
+        <div class="float-tag tag-top">LEVEL UP <b>↗</b></div><div class="float-tag tag-bottom">GOOD VIBES ONLY ✦</div>
+      </div>
+    </section>
+    <section class="category-section" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">FIND YOUR THING</div><h2>Browse by mood</h2></div></div>
+      <div class="category-list" id="categoryList">
+        <button class="category-chip selected" data-category="All">✦ <span>All games</span></button>
+        <button class="category-chip" data-category="Action">⚡ <span>Action</span></button>
+        <button class="category-chip" data-category="Puzzle">🧩 <span>Puzzle</span></button>
+        <button class="category-chip" data-category="Racing">🏁 <span>Racing</span></button>
+        <button class="category-chip" data-category="Sports">🏀 <span>Sports</span></button>
+        <button class="category-chip" data-category="Simulation">🌱 <span>Simulation</span></button>
+      </div>
+    </section>
+    <section class="library-section" id="library">
+      <div class="section-heading library-heading"><div><div class="eyebrow">THE PLAYGROUND</div><h2>Find your next game</h2><p class="section-subtitle">A few good clicks away from your next high score.</p></div><label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games..." aria-label="Search games"></label></div>
+      <div class="game-grid" id="gameGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No games match that search yet. Try another title or category.</div>
+    </section>
+    <section class="join-banner" id="recent"><div><div class="eyebrow">MAKE YOURSELF AT HOME</div><h2>Your games. Your corner<br>of the internet.</h2><p>Create an account to keep your favorites close. Account features are coming soon.</p></div><button class="button button-light" id="bannerSignup">Get started <span>↗</span></button><div class="banner-spark">✳</div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="./"><span class="brand-mark">C</span><span>chromatic<span class="brand-dot">.</span></span></a><span>Made for the love of playing.</span><span>© <span id="year"></span> Chromatic</span></footer>
+  <dialog id="accountDialog" class="account-dialog"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><div class="dialog-mark">C</div><div class="eyebrow">COMING SOON</div><h2>Accounts are on the way.</h2><p>We're building secure sign-in, profiles, and saved favorites. Check back soon.</p><button class="button button-primary dialog-ok" id="dialogOk">Sounds good</button></dialog>
+</body>
+</html>
